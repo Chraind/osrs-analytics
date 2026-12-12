@@ -396,3 +396,7 @@
 2026-12-11 01:32:59  stored hiscores for Cyrotion 
 2026-12-11 01:33:00  ---- run end ---- 
 2026-12-11 14:51:33  [players] total 91994 (members 82960, f2p 8986, seasonal 0) on 353 worlds 
+2026-12-12 01:30:58  ---- run start ---- 
+2026-12-12 01:30:58  prices failed: there is no package called ‘curl’ 
+2026-12-12 01:30:58  hiscores unavailable for Cyrotion (status none) 
+2026-12-12 01:30:58  ---- run end ---- 
